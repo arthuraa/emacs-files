@@ -445,6 +445,7 @@ value of compile-command henceforth.
   (rocq-mode . rocq-follow-viewport-mode)
   (rocq-mode . rocq-auto-goals-at-point-mode)
   :bind (:map rocq-mode-map
+              ("C-c C-l" . rocq-request)
               ("C-c C-k" . eglot-shutdown)))
 
 (defun set-proof-general-keys ()
