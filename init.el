@@ -422,10 +422,10 @@ value of compile-command henceforth.
 ;;;; * Lean4
 
 (use-package lean4-mode
-  :straight (lean4-mode
-             :type git
-             :repo "https://github.com/leanprover-community/lean4-mode.git"
-             :rev :last-release)
+  :commands lean4-mode
+  :straight (lean4-mode :type git :host github
+             :repo "leanprover-community/lean4-mode"
+             :files ("*.el" "data"))
   ; Deferring this also keeps lsp-mode out of startup.
   :defer t)
 
